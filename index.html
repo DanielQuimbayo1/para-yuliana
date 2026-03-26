@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>para yuliana</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <audio id="musica" autoplay loop preload="auto">
+        <source src="musica.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="fondo"></div>
+    <div class="corazones" id="corazones"></div>
+    <div class="particulas" id="particulas"></div>
+
+    <section id="pantalla-carga" class="pantalla-carga">
+        <div class="loader-card">
+            <p class="loader-tag">iniciando</p>
+            <h1>para yuliana</h1>
+            <div class="loader-bar">
+                <span id="loader-fill"></span>
+            </div>
+            <p id="loader-text" class="loader-text">cargando detalle especial...</p>
+        </div>
+    </section>
+
+    <main class="contenedor oculta" id="contenido-principal">
+        <section class="hero tarjeta">
+            <p class="etiqueta">la primera persona a la que le hago una carta virtual.. y espero que la ultima</p>
+
+            <h1 id="titulo" class="titulo"></h1>
+            <p id="subtitulo" class="subtitulo"></p>
+
+            <div class="botones">
+                <button id="btn-abrir" class="btn btn-principal">abrir detalle</button>
+                <button id="btn-terminal" class="btn btn-secundario">modo sistema</button>
+            </div>
+
+            <div id="carta" class="carta oculta">
+                <p id="texto-carta"></p>
+            </div>
+        </section>
+
+        <section id="terminal-box" class="terminal tarjeta oculta">
+            <div class="terminal-top">
+                <div class="luces">
+                    <span class="luz roja"></span>
+                    <span class="luz amarilla"></span>
+                    <span class="luz verde"></span>
+                </div>
+                <p>sentimientos.exe</p>
+            </div>
+
+            <div id="terminal-body" class="terminal-body"></div>
+
+            <div id="resultado" class="resultado oculta">
+                <p>analisis final del sistema:</p>
+                <h2>yuliana, eres alguien muy especial para mi 💗</h2>
+                <span>gracias por existir y por inspirar este pequeno detalle.</span>
+                <button id="btn-repetir" class="btn btn-principal">ver otra vez</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
